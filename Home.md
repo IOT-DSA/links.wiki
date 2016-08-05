@@ -1,1 +1,1 @@
-Welcome to the links wiki!
+The project is meant to contain a list of all the DSLinks out there, that need to be deployed automatically by our countinous deployment system.
